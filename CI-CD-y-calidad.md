@@ -276,7 +276,6 @@ test("analiza texto y muestra resultados", async () => {
 });
 ```
 
-Mencionar este tipo de plan como “siguiente paso” demuestra que el diseño del frontend está listo para ser probado de forma automatizada.
 
 ---
 
